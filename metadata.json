@@ -1,0 +1,8 @@
+
+{
+  "name": "ParkMate 3D - Smart Parking System",
+  "description": "A high-end, responsive 3D parking management system featuring interactive 3D lot visualization and mobile-native user experience.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
